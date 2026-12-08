@@ -1,4 +1,3 @@
-# quiz_master_23f2001685
 It is a multi-user app (one requires an administrator and other users) that acts as an exam preparation site for multiple courses.
 
 ---
@@ -61,6 +60,4 @@ Admin Login
 - email:    admin@quizmaster.com
 - password: admin@1234
 
-User Login
-- email:    ishantkumar761@gmail.com
-- password: user@1234
+
